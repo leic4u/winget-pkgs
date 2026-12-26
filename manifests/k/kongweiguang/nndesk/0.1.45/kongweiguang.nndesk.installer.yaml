@@ -11,8 +11,8 @@ InstallModes:
 - silent
 - silentWithProgress
 InstallerSwitches:
-  Silent: /VERYSILENT /SUPPRESSMSGBOXES /NORESTART /SP- /CLOSEAPPLICATIONS
-  SilentWithProgress: /SILENT /SUPPRESSMSGBOXES /NORESTART /SP- /CLOSEAPPLICATIONS
+  Silent: /SILENT
+  SilentWithProgress: /SILENT
 UpgradeBehavior: install
 ProductCode: '{8374C7FE-C4BB-44CF-B535-1F795EB4A7BE}_is1'
 ReleaseDate: 2026-12-25
